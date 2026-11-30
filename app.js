@@ -278,8 +278,21 @@
 
   function wireBriefForm() {
     const form = document.getElementById('brief-form');
+    const successBox = document.getElementById('brief-success');
+    const resetBtn = document.getElementById('brief-reset-btn');
     const sendBtn = document.getElementById('brief-send-btn');
+    const sendLabel = sendBtn?.querySelector('.btn-label');
     const copyBtn = document.getElementById('brief-copy-btn');
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        successBox.hidden = true;
+        form.classList.remove('is-closing');
+        form.hidden = false;
+        const statusEl = document.getElementById('brief-status');
+        if (statusEl) statusEl.hidden = true;
+      });
+    }
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -293,8 +306,12 @@
         return;
       }
 
+      const statusEl = document.getElementById('brief-status');
+      if (statusEl) statusEl.hidden = true;
+
       sendBtn.disabled = true;
-      sendBtn.textContent = C.contact.form.sending || 'Se trimite...';
+      sendBtn.classList.add('is-loading');
+      if (sendLabel) sendLabel.textContent = C.contact.form.sending || 'Se trimite cererea...';
 
       try {
         const res = await fetch(`https://formsubmit.co/ajax/${C.contact.email}`, {
@@ -319,8 +336,12 @@
 
         const data = await res.json().catch(() => ({}));
         if (res.ok && (data.success === 'true' || data.success === true)) {
-          showBriefStatus('success', '✓ Mulțumim! Cererea ta a fost trimisă către contact@amini.ro. Revenim rapid cu un răspuns.');
-          form.reset();
+          form.classList.add('is-closing');
+          setTimeout(() => {
+            form.hidden = true;
+            form.reset();
+            successBox.hidden = false;
+          }, 320);
         } else {
           throw new Error(data.message || 'Eroare la trimitere');
         }
@@ -328,7 +349,8 @@
         showBriefStatus('error', `Nu am putut trimite automat. Poți copia mesajul sau scrie direct la ${C.contact.email}.`);
       } finally {
         sendBtn.disabled = false;
-        sendBtn.textContent = C.contact.form.sendEmail;
+        sendBtn.classList.remove('is-loading');
+        if (sendLabel) sendLabel.textContent = C.contact.form.sendEmail;
       }
     });
 

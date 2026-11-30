@@ -891,8 +891,89 @@ p {
 }
 
 .btn:disabled {
-  opacity: 0.6;
+  opacity: 0.72;
   cursor: wait;
+}
+
+.btn-spinner {
+  display: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(250, 248, 244, 0.35);
+  border-top-color: var(--bg);
+  border-radius: 50%;
+  animation: brief-spin 0.7s linear infinite;
+}
+
+.btn.is-loading .btn-spinner {
+  display: inline-block;
+}
+
+.brief-shell {
+  position: relative;
+}
+
+.brief-card.is-closing {
+  opacity: 0;
+  transform: translateY(-10px) scale(0.985);
+  transition: opacity 0.32s var(--ease), transform 0.32s var(--ease);
+}
+
+.brief-success {
+  align-items: center;
+  text-align: center;
+  padding: clamp(36px, 5vw, 56px) clamp(24px, 4vw, 44px);
+  gap: 16px;
+  animation: brief-reveal 0.48s var(--ease) both;
+}
+
+.brief-success[hidden],
+.brief-card[hidden] {
+  display: none;
+}
+
+.brief-success h3 {
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.brief-success p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 420px;
+  margin-bottom: 8px;
+}
+
+.success-icon {
+  color: var(--sand);
+  margin-bottom: 4px;
+}
+
+.success-circle {
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  animation: draw-stroke 0.55s var(--ease) 0.08s forwards;
+}
+
+.success-check {
+  stroke-dasharray: 34;
+  stroke-dashoffset: 34;
+  animation: draw-stroke 0.35s var(--ease) 0.42s forwards;
+}
+
+@keyframes brief-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes brief-reveal {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes draw-stroke {
+  to { stroke-dashoffset: 0; }
 }
 
 /* FOOTER */

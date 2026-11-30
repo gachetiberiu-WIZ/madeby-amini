@@ -134,45 +134,62 @@
           <a id="direct-email-link" class="direct-email" href="mailto:contact@amini.ro">contact@amini.ro</a>
         </div>
 
-        <form id="brief-form" class="brief-card" novalidate>
-          <div class="brief-row">
-            <div class="brief-field">
-              <label class="brief-label" for="brief-name">Nume / Brand *</label>
-              <input id="brief-name" name="name" type="text" class="brief-input" placeholder="Ex: Andrei · Restaurant X" required autocomplete="name">
+        <div class="brief-shell">
+          <form id="brief-form" class="brief-card" novalidate>
+            <div class="brief-row">
+              <div class="brief-field">
+                <label class="brief-label" for="brief-name">Nume / Brand *</label>
+                <input id="brief-name" name="name" type="text" class="brief-input" placeholder="Ex: Andrei · Restaurant X" required autocomplete="name">
+              </div>
+              <div class="brief-field">
+                <label class="brief-label" for="brief-email">Email *</label>
+                <input id="brief-email" name="email" type="email" class="brief-input" placeholder="nume@companie.ro" required autocomplete="email">
+              </div>
             </div>
+
             <div class="brief-field">
-              <label class="brief-label" for="brief-email">Email *</label>
-              <input id="brief-email" name="email" type="email" class="brief-input" placeholder="nume@companie.ro" required autocomplete="email">
+              <label class="brief-label" for="brief-phone">Telefon (opțional)</label>
+              <input id="brief-phone" name="phone" type="tel" class="brief-input" placeholder="07xx xxx xxx" autocomplete="tel">
             </div>
-          </div>
 
-          <div class="brief-field">
-            <label class="brief-label" for="brief-phone">Telefon (opțional)</label>
-            <input id="brief-phone" name="phone" type="tel" class="brief-input" placeholder="07xx xxx xxx" autocomplete="tel">
-          </div>
+            <div class="brief-field">
+              <label class="brief-label" data-i18n="contact.form.categoryLabel">Tip proiect</label>
+              <div id="brief-categories" class="chip-group" role="group"></div>
+            </div>
 
-          <div class="brief-field">
-            <label class="brief-label" data-i18n="contact.form.categoryLabel">Tip proiect</label>
-            <div id="brief-categories" class="chip-group" role="group"></div>
-          </div>
+            <div class="brief-field">
+              <label class="brief-label" data-i18n="contact.form.quantityLabel">Cantitate estimată</label>
+              <div id="brief-quantities" class="chip-group" role="group"></div>
+            </div>
 
-          <div class="brief-field">
-            <label class="brief-label" data-i18n="contact.form.quantityLabel">Cantitate estimată</label>
-            <div id="brief-quantities" class="chip-group" role="group"></div>
-          </div>
+            <div class="brief-field">
+              <label class="brief-label" for="brief-message" data-i18n="contact.form.messageLabel">Pe scurt despre idee</label>
+              <textarea id="brief-message" name="message" class="brief-textarea" rows="3"></textarea>
+            </div>
 
-          <div class="brief-field">
-            <label class="brief-label" for="brief-message" data-i18n="contact.form.messageLabel">Pe scurt despre idee</label>
-            <textarea id="brief-message" name="message" class="brief-textarea" rows="3"></textarea>
-          </div>
+            <p id="brief-status" class="brief-status" role="status" aria-live="polite" hidden></p>
 
-          <p id="brief-status" class="brief-status" role="status" aria-live="polite" hidden></p>
+            <div class="brief-actions">
+              <button type="submit" class="btn btn-dark" id="brief-send-btn">
+                <span class="btn-spinner" aria-hidden="true"></span>
+                <span class="btn-label" data-i18n="contact.form.sendEmail">Trimite cerere de ofertă</span>
+              </button>
+              <button type="button" class="btn btn-ghost" id="brief-copy-btn" data-i18n="contact.form.copyBrief">Copiază mesajul</button>
+            </div>
+          </form>
 
-          <div class="brief-actions">
-            <button type="submit" class="btn btn-dark" id="brief-send-btn" data-i18n="contact.form.sendEmail">Trimite cererea</button>
-            <button type="button" class="btn btn-ghost" id="brief-copy-btn" data-i18n="contact.form.copyBrief">Copiază mesajul</button>
+          <div id="brief-success" class="brief-card brief-success" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 52 52" width="56" height="56" fill="none">
+                <circle class="success-circle" cx="26" cy="26" r="24" stroke="currentColor" stroke-width="2" />
+                <path class="success-check" d="M16 26.5l7 7 13.5-14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Mulțumim pentru interes!</h3>
+            <p>Am primit cererea ta de ofertă și revenim în cel mai scurt timp cu un mesaj și o propunere adaptată proiectului tău.</p>
+            <button type="button" class="btn btn-ghost btn-sm" id="brief-reset-btn">Trimite o altă cerere</button>
           </div>
-        </form>
+        </div>
       </div>
     </section>
   </main>
