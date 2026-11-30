@@ -172,15 +172,15 @@ window.AMINI_CONTENT = {
     },
     about: {
       eyebrow: 'CINE SUNTEM NOI · ATELIERUL AMINI',
-      title: 'Oamenii din spatele fiecărui obiect.',
-      lead: 'Suntem fondatorii Amini — un atelier independent de design și imprimare 3D din România, născut din pasiunea pentru forme curate, texturi tactile și obiecte făcute cu grijă.',
-      body: 'Pe lângă colecția noastră de decor pentru casă de pe amini.ro, colaborăm direct cu restaurante, organizatori de evenimente și branduri care vor piese unicat. Lucrezi direct cu noi — de la prima schiță și prototipul fizic, până la finisaj și livrare, fără intermediari.',
+      title: 'Tiberiu și Irina — oamenii din spatele fiecărui obiect.',
+      lead: 'Suntem Tiberiu — designer de produs cu studii în arhitectură și artă — și Irina — fostă multiplă campioană națională și internațională la gimnastică artistică. Împreună conducem atelierul independent de design și imprimare 3D Amini.',
+      body: 'Îmbinăm rigoarea arhitecturală și sensibilitatea artistică cu disciplina perfecționistă din sportul de performanță. Pe lângă colecția noastră de decor de pe amini.ro, colaborăm direct cu restaurante, organizatori de evenimente și branduri care vor piese unicat — de la prima schiță și prototipul fizic, până la finisaj și livrare, fără intermediari.',
       highlights: [
         { value: 'In-house', label: 'Design, prototipare și producție în atelierul nostru' },
         { value: 'Direct', label: 'Comunici direct cu oamenii care creează obiectul' },
         { value: 'Fără compromis', label: 'Testăm fizic fiecare piesă înainte de serie' }
       ],
-      imageAlt: 'Fondatorii Amini în atelier, alături de colecția de obiecte imprimate 3D și imprimanta 3D'
+      imageAlt: 'Tiberiu și Irina, fondatorii Amini, în atelierul lor de design și imprimare 3D'
     },
     reviews: {
       eyebrow: 'FEEDBACK CLIENȚI',
@@ -402,15 +402,15 @@ window.AMINI_CONTENT = {
     },
     about: {
       eyebrow: 'CINE SUNTEM NOI · ATELIERUL AMINI',
-      title: 'Oamenii din spatele fiecărui obiect.',
-      lead: 'Suntem fondatorii Amini — un atelier independent de design și imprimare 3D din România, născut din pasiunea pentru forme curate, texturi tactile și obiecte făcute cu grijă.',
-      body: 'Pe lângă colecția noastră de decor pentru casă de pe amini.ro, colaborăm direct cu restaurante, organizatori de evenimente și branduri care vor piese unicat. Lucrezi direct cu noi — de la prima schiță și prototipul fizic, până la finisaj și livrare, fără intermediari.',
+      title: 'Tiberiu și Irina — oamenii din spatele fiecărui obiect.',
+      lead: 'Suntem Tiberiu — designer de produs cu studii în arhitectură și artă — și Irina — fostă multiplă campioană națională și internațională la gimnastică artistică. Împreună conducem atelierul independent de design și imprimare 3D Amini.',
+      body: 'Îmbinăm rigoarea arhitecturală și sensibilitatea artistică cu disciplina perfecționistă din sportul de performanță. Pe lângă colecția noastră de decor de pe amini.ro, colaborăm direct cu restaurante, organizatori de evenimente și branduri care vor piese unicat — de la prima schiță și prototipul fizic, până la finisaj și livrare, fără intermediari.',
       highlights: [
         { value: 'In-house', label: 'Design, prototipare și producție în atelierul nostru' },
         { value: 'Direct', label: 'Comunici direct cu oamenii care creează obiectul' },
         { value: 'Fără compromis', label: 'Testăm fizic fiecare piesă înainte de serie' }
       ],
-      imageAlt: 'Fondatorii Amini în atelier, alături de colecția de obiecte imprimate 3D și imprimanta 3D'
+      imageAlt: 'Tiberiu și Irina, fondatorii Amini, în atelierul lor de design și imprimare 3D'
     },
     reviews: {
       eyebrow: 'CLIENT FEEDBACK',
