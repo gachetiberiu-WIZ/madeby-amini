@@ -24,6 +24,15 @@ window.AMINI_PRESENTATION = {
       { "image": "assets/octopus-06.jpg" }
     ]
   },
+  "wedding": {
+    "image": "assets/studio-wedding.png",
+    "originalImage": "assets/wedding-01.jpg",
+    "gallery": [
+      { "image": "assets/wedding-01.jpg" },
+      { "image": "assets/wedding-02.jpg" },
+      { "image": "assets/wedding-03.jpg" }
+    ]
+  },
   "trophy": {
     "image": "assets/studio-trophy-v02.png",
     "originalImage": "assets/trophy-01.jpg",

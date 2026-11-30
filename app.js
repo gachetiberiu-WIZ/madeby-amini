@@ -10,7 +10,7 @@
     selectedQuantity: C.contact.form.quantities[1]
   };
 
-  const HERO_IDS = ['tower', 'trophy', 'octopus', 'flowers', 'table-sign', 'green-set'];
+  const HERO_IDS = ['tower', 'trophy', 'wedding', 'octopus', 'flowers', 'green-set'];
 
   function getProjectPhotos(item) {
     const pres = P[item.id];

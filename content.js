@@ -71,6 +71,17 @@ window.AMINI_CONTENT = {
           details: ['Finisaj cu aerograf', 'Soclu inscripționat', 'Piese centrale de campanie']
         },
         {
+          id: 'wedding',
+          client: 'Evenimente Private',
+          title: 'Mărturii & suporturi foto',
+          category: 'awards',
+          categoryLabel: 'Trofee & Evenimente',
+          studioHero: true,
+          alt: 'Figurine imprimate 3D în nuanțe pastel cu plăcuță personalizată și suport pentru poze de nuntă',
+          description: 'Figurine miniaturale imprimate 3D în nuanțe pastel și perlate, cu plăcuță personalizată cu nume și dată și fantă integrată pentru fotografii sau cartonașe de masă.',
+          details: ['Plăcuță cu nume & dată', 'Suport foto integrat', 'Culori pastel & perlate']
+        },
+        {
           id: 'trophy',
           client: 'Cupa Marian Drăgulescu',
           title: 'Trofee Competiție Gimnastică',
