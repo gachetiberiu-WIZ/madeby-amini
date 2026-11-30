@@ -252,28 +252,84 @@
   }
 
   function buildBriefText() {
+    const name = (document.getElementById('brief-name')?.value || '').trim();
+    const email = (document.getElementById('brief-email')?.value || '').trim();
+    const phone = (document.getElementById('brief-phone')?.value || '').trim();
     const msg = (document.getElementById('brief-message')?.value || '').trim();
-    const lines = [
-      'Bună, Amini!',
-      '',
-      `Tip proiect: ${state.selectedCategory}`,
-      `Cantitate estimată: ${state.selectedQuantity}`
-    ];
+    const lines = ['Bună, Amini!', ''];
+    if (name) lines.push(`Nume / Brand: ${name}`);
+    if (email) lines.push(`Email: ${email}`);
+    if (phone) lines.push(`Telefon: ${phone}`);
+    lines.push(`Tip proiect: ${state.selectedCategory}`);
+    lines.push(`Cantitate estimată: ${state.selectedQuantity}`);
     if (msg) {
       lines.push('', 'Detalii proiect:', msg);
     }
     return lines.join('\n');
   }
 
+  function showBriefStatus(type, text) {
+    const el = document.getElementById('brief-status');
+    if (!el) return;
+    el.hidden = false;
+    el.className = `brief-status is-${type}`;
+    el.textContent = text;
+  }
+
   function wireBriefForm() {
     const form = document.getElementById('brief-form');
+    const sendBtn = document.getElementById('brief-send-btn');
     const copyBtn = document.getElementById('brief-copy-btn');
 
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const subject = encodeURIComponent(`Proiect personalizat Amini — ${state.selectedCategory}`);
-      const body = encodeURIComponent(buildBriefText());
-      window.location.href = `mailto:${C.contact.email}?subject=${subject}&body=${body}`;
+      const name = (document.getElementById('brief-name')?.value || '').trim();
+      const email = (document.getElementById('brief-email')?.value || '').trim();
+      const phone = (document.getElementById('brief-phone')?.value || '').trim();
+      const message = (document.getElementById('brief-message')?.value || '').trim();
+
+      if (!name || !email || !email.includes('@')) {
+        showBriefStatus('error', 'Te rugăm să completezi numele și o adresă de email validă ca să îți putem răspunde.');
+        return;
+      }
+
+      sendBtn.disabled = true;
+      sendBtn.textContent = C.contact.form.sending || 'Se trimite...';
+
+      try {
+        const res = await fetch(`https://formsubmit.co/ajax/${C.contact.email}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: `Cerere B2B Made by Amini — ${name} (${state.selectedCategory})`,
+            _replyto: email,
+            _template: 'table',
+            _captcha: 'false',
+            'Nume / Brand': name,
+            'Email': email,
+            'Telefon': phone || '—',
+            'Tip proiect': state.selectedCategory,
+            'Cantitate estimată': state.selectedQuantity,
+            'Detalii proiect': message || '—'
+          })
+        });
+
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && (data.success === 'true' || data.success === true)) {
+          showBriefStatus('success', '✓ Mulțumim! Cererea ta a fost trimisă către contact@amini.ro. Revenim rapid cu un răspuns.');
+          form.reset();
+        } else {
+          throw new Error(data.message || 'Eroare la trimitere');
+        }
+      } catch {
+        showBriefStatus('error', `Nu am putut trimite automat. Poți copia mesajul sau scrie direct la ${C.contact.email}.`);
+      } finally {
+        sendBtn.disabled = false;
+        sendBtn.textContent = C.contact.form.sendEmail;
+      }
     });
 
     copyBtn.addEventListener('click', async () => {
@@ -286,7 +342,6 @@
           copyBtn.textContent = orig;
         }, 2000);
       } catch {
-        // Fallback if clipboard unavailable
         const ta = document.getElementById('brief-message');
         if (ta) {
           ta.focus();

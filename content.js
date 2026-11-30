@@ -226,7 +226,8 @@ window.AMINI_CONTENT = {
         quantities: ['1 – 10 buc.', '10 – 50 buc.', '50 – 200 buc.', '200+ buc.', 'Încă nu știu'],
         messageLabel: 'Pe scurt despre idee',
         messagePlaceholder: 'Ex: Ne dorim 30 de suporturi de masă cu logo-ul restaurantului pentru luna viitoare...',
-        sendEmail: 'Trimite pe email',
+        sendEmail: 'Trimite cererea',
+        sending: 'Se trimite...',
         copyBrief: 'Copiază mesajul',
         copied: 'Copiat!'
       }
