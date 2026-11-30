@@ -880,6 +880,12 @@ p {
   flex-wrap: wrap;
 }
 
+.footer-brand img {
+  width: 78px;
+  height: auto;
+  object-fit: contain;
+}
+
 .footer-links {
   display: flex;
   align-items: center;
