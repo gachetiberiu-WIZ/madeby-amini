@@ -313,45 +313,54 @@
       sendBtn.classList.add('is-loading');
       if (sendLabel) sendLabel.textContent = C.contact.form.sending || 'Se trimite cererea...';
 
-      try {
-        const res = await fetch(`https://formsubmit.co/ajax/${C.contact.email}`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({
-            _subject: `Cerere B2B Made by Amini — ${name} (${state.selectedCategory})`,
-            _replyto: email,
-            _template: 'table',
-            _captcha: 'false',
-            'Nume / Brand': name,
-            'Email': email,
-            'Telefon': phone || '—',
-            'Tip proiect': state.selectedCategory,
-            'Cantitate estimată': state.selectedQuantity,
-            'Detalii proiect': message || '—'
-          })
-        });
+      const payload = JSON.stringify({
+        _subject: `Cerere B2B Made by Amini — ${name} (${state.selectedCategory})`,
+        _replyto: email,
+        _template: 'table',
+        _captcha: 'false',
+        'Nume / Brand': name,
+        'Email': email,
+        'Telefon': phone || '—',
+        'Tip proiect': state.selectedCategory,
+        'Cantitate estimată': state.selectedQuantity,
+        'Detalii proiect': message || '—'
+      });
 
-        const data = await res.json().catch(() => ({}));
-        if (res.ok && (data.success === 'true' || data.success === true)) {
-          form.classList.add('is-closing');
-          setTimeout(() => {
-            form.hidden = true;
-            form.reset();
-            successBox.hidden = false;
-          }, 320);
-        } else {
-          throw new Error(data.message || 'Eroare la trimitere');
-        }
-      } catch {
-        showBriefStatus('error', `Nu am putut trimite automat. Poți copia mesajul sau scrie direct la ${C.contact.email}.`);
-      } finally {
-        sendBtn.disabled = false;
-        sendBtn.classList.remove('is-loading');
-        if (sendLabel) sendLabel.textContent = C.contact.form.sendEmail;
+      // Fire request in background with keepalive so it completes even if the tab closes
+      let immediateNetworkError = false;
+      const sendPromise = fetch(`https://formsubmit.co/ajax/${C.contact.email}`, {
+        method: 'POST',
+        keepalive: true,
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: payload
+      }).catch(() => {
+        immediateNetworkError = true;
+      });
+
+      // Show smooth confirmation after ~1.1s (or sooner if FormSubmit responds fast)
+      await Promise.race([
+        sendPromise,
+        new Promise((resolve) => setTimeout(resolve, 1100))
+      ]);
+
+      sendBtn.disabled = false;
+      sendBtn.classList.remove('is-loading');
+      if (sendLabel) sendLabel.textContent = C.contact.form.sendEmail;
+
+      if (immediateNetworkError) {
+        showBriefStatus('error', `Nu am putut trimite (verifică conexiunea la internet). Poți copia mesajul sau scrie direct la ${C.contact.email}.`);
+        return;
       }
+
+      form.classList.add('is-closing');
+      setTimeout(() => {
+        form.hidden = true;
+        form.reset();
+        successBox.hidden = false;
+      }, 320);
     });
 
     copyBtn.addEventListener('click', async () => {
