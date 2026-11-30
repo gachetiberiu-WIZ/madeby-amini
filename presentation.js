@@ -8,7 +8,8 @@ window.AMINI_PRESENTATION = {
       { "image": "assets/tower-02.jpg" },
       { "image": "assets/tower-03.jpg" },
       { "image": "assets/tower-04.jpg" },
-      { "image": "assets/tower-05.jpg" }
+      { "image": "assets/tower-table-01.jpg" },
+      { "image": "assets/tower-table-02.jpg" }
     ]
   },
   "octopus": {
@@ -26,9 +27,12 @@ window.AMINI_PRESENTATION = {
     "image": "assets/studio-trophy-v02.png",
     "originalImage": "assets/trophy-01.jpg",
     "gallery": [
+      { "image": "assets/trophy-03.jpg" },
+      { "image": "assets/trophy-marian-01.jpg" },
+      { "image": "assets/trophy-marian-02.jpg" },
+      { "image": "assets/trophy-marian-03.jpg" },
       { "image": "assets/trophy-01.jpg" },
       { "image": "assets/trophy-02.jpg" },
-      { "image": "assets/trophy-03.jpg" },
       { "image": "assets/trophy-04.jpg" }
     ]
   },
