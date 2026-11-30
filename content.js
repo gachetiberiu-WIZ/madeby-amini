@@ -218,7 +218,7 @@ window.AMINI_CONTENT = {
       eyebrow: 'HAI SĂ CREĂM ÎMPREUNĂ',
       title: 'Ai o idee pentru brandul tău?',
       body: 'Spune-ne câteva detalii și revenim rapid cu propuneri concrete, opțiuni de personalizare și estimare de timp.',
-      email: 'irina.paun1998@gmail.com',
+      email: 'contact@amini.ro',
       form: {
         categoryLabel: 'Tip proiect',
         categories: ['HoReCa (râșnițe, semne, decor)', 'Trofee & Evenimente', 'Display & Retail', 'Cadouri Corporate / Branded', 'Alt proiect personalizat'],
@@ -448,7 +448,7 @@ window.AMINI_CONTENT = {
       eyebrow: 'LET’S CREATE TOGETHER',
       title: 'Have an idea for your brand?',
       body: 'Share a few details below and we’ll reply with concrete suggestions, customization options, and an estimated timeline.',
-      email: 'irina.paun1998@gmail.com',
+      email: 'contact@amini.ro',
       form: {
         categoryLabel: 'Project type',
         categories: ['Hospitality (grinders, signs, decor)', 'Awards & Events', 'Display & Retail', 'Corporate / Branded Gifts', 'Other custom project'],
