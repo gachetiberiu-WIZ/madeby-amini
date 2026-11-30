@@ -71,17 +71,6 @@ window.AMINI_CONTENT = {
           details: ['Finisaj cu aerograf', 'Soclu inscripționat', 'Piese centrale de campanie']
         },
         {
-          id: 'wedding',
-          client: 'Evenimente Private',
-          title: 'Mărturii & suporturi foto',
-          category: 'awards',
-          categoryLabel: 'Trofee & Evenimente',
-          studioHero: true,
-          alt: 'Figurine imprimate 3D în nuanțe pastel cu plăcuță personalizată și suport pentru poze de nuntă',
-          description: 'Figurine miniaturale imprimate 3D în nuanțe pastel și perlate, cu plăcuță personalizată cu nume și dată și fantă integrată pentru fotografii sau cartonașe de masă.',
-          details: ['Plăcuță cu nume & dată', 'Suport foto integrat', 'Culori pastel & perlate']
-        },
-        {
           id: 'trophy',
           client: 'Cupa Marian Drăgulescu',
           title: 'Trofee Competiție Gimnastică',
@@ -91,6 +80,17 @@ window.AMINI_CONTENT = {
           alt: 'Trofeu personalizat Cupa Marian Drăgulescu cu siluetă de gimnast în cerc auriu',
           description: 'Trofee create special pentru Cupa Marian Drăgulescu: siluetă sculpturală de gimnast încadrată într-un cerc auriu, pe soclu negru personalizat.',
           details: ['Design dedicat competiției', 'Contrast negru mat & auriu', 'Soclu inscripționat']
+        },
+        {
+          id: 'wedding',
+          client: 'Evenimente Private',
+          title: 'Mărturii & suporturi foto',
+          category: 'awards',
+          categoryLabel: 'Trofee & Evenimente',
+          studioHero: true,
+          alt: 'Figurine imprimate 3D în nuanțe pastel cu plăcuță personalizată și suport pentru poze de nuntă',
+          description: 'Figurine miniaturale imprimate 3D în nuanțe pastel și perlate, cu plăcuță personalizată cu nume și dată și fantă integrată pentru fotografii sau cartonașe de masă.',
+          details: ['Plăcuță cu nume & dată', 'Suport foto integrat', 'Culori pastel & perlate']
         },
         {
           id: 'table-sign',
