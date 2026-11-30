@@ -190,6 +190,23 @@
       .join('');
   }
 
+  function renderAbout() {
+    const img = document.getElementById('about-image');
+    if (img && C.about.imageAlt) img.alt = C.about.imageAlt;
+
+    const highlightsEl = document.getElementById('about-highlights');
+    if (!highlightsEl) return;
+    highlightsEl.innerHTML = C.about.highlights
+      .map(
+        (h) => `
+      <div>
+        <div class="stat-value">${h.value}</div>
+        <div class="stat-label">${h.label}</div>
+      </div>`
+      )
+      .join('');
+  }
+
   function renderReviews() {
     const grid = document.getElementById('reviews-grid');
     grid.innerHTML = C.reviews.items
@@ -406,6 +423,7 @@
   renderFilters();
   renderProjects();
   renderApproach();
+  renderAbout();
   renderReviews();
   renderBriefForm();
   wireBriefForm();

@@ -4,6 +4,7 @@ window.AMINI_CONTENT = {
     nav: {
       projects: 'Proiecte',
       approach: 'Cum colaborăm',
+      about: 'Cine suntem',
       reviews: 'Recenzii',
       contact: 'Contact',
       store: 'Magazin amini.ro ↗',
@@ -62,12 +63,12 @@ window.AMINI_CONTENT = {
         {
           id: 'octopus',
           client: 'Buongiorno',
-          title: 'Sculptură Caracatiță',
+          title: 'Sculpturi Caracatiță & Calamar',
           category: 'hospitality',
           categoryLabel: 'HoReCa',
-          alt: 'Sculptură portocalie în formă de caracatiță pictată cu aerograf pentru Buongiorno',
-          description: 'Sculptură decorativă pictată manual cu aerograful, realizată pentru campania dedicată fructelor de mare, montată pe soclu personalizat.',
-          details: ['Finisaj cu aerograf', 'Soclu inscripționat', 'Piesă centrală de campanie']
+          alt: 'Sculpturi pictate cu aerograf în formă de caracatiță și calamar pentru Buongiorno',
+          description: 'Sculpturi decorative pictate manual cu aerograful, realizate pentru campania dedicată fructelor de mare, montate pe socluri personalizate.',
+          details: ['Finisaj cu aerograf', 'Soclu inscripționat', 'Piese centrale de campanie']
         },
         {
           id: 'trophy',
@@ -168,6 +169,18 @@ window.AMINI_CONTENT = {
           body: 'Producem seria stabilită cu control atent al calității și livrăm gata de folosit în locație sau la eveniment.'
         }
       ]
+    },
+    about: {
+      eyebrow: 'CINE SUNTEM NOI · ATELIERUL AMINI',
+      title: 'Oamenii din spatele fiecărui obiect.',
+      lead: 'Suntem fondatorii Amini — un atelier independent de design și imprimare 3D din România, născut din pasiunea pentru forme curate, texturi tactile și obiecte făcute cu grijă.',
+      body: 'Pe lângă colecția noastră de decor pentru casă de pe amini.ro, colaborăm direct cu restaurante, organizatori de evenimente și branduri care vor piese unicat. Lucrezi direct cu noi — de la prima schiță și prototipul fizic, până la finisaj și livrare, fără intermediari.',
+      highlights: [
+        { value: 'In-house', label: 'Design, prototipare și producție în atelierul nostru' },
+        { value: 'Direct', label: 'Comunici direct cu oamenii care creează obiectul' },
+        { value: 'Fără compromis', label: 'Testăm fizic fiecare piesă înainte de serie' }
+      ],
+      imageAlt: 'Fondatorii Amini în atelier, alături de colecția de obiecte imprimate 3D și imprimanta 3D'
     },
     reviews: {
       eyebrow: 'FEEDBACK CLIENȚI',
@@ -386,6 +399,18 @@ window.AMINI_CONTENT = {
           body: 'We manufacture your run with careful quality checks and deliver ready for your venue, retail counter, or event.'
         }
       ]
+    },
+    about: {
+      eyebrow: 'CINE SUNTEM NOI · ATELIERUL AMINI',
+      title: 'Oamenii din spatele fiecărui obiect.',
+      lead: 'Suntem fondatorii Amini — un atelier independent de design și imprimare 3D din România, născut din pasiunea pentru forme curate, texturi tactile și obiecte făcute cu grijă.',
+      body: 'Pe lângă colecția noastră de decor pentru casă de pe amini.ro, colaborăm direct cu restaurante, organizatori de evenimente și branduri care vor piese unicat. Lucrezi direct cu noi — de la prima schiță și prototipul fizic, până la finisaj și livrare, fără intermediari.',
+      highlights: [
+        { value: 'In-house', label: 'Design, prototipare și producție în atelierul nostru' },
+        { value: 'Direct', label: 'Comunici direct cu oamenii care creează obiectul' },
+        { value: 'Fără compromis', label: 'Testăm fizic fiecare piesă înainte de serie' }
+      ],
+      imageAlt: 'Fondatorii Amini în atelier, alături de colecția de obiecte imprimate 3D și imprimanta 3D'
     },
     reviews: {
       eyebrow: 'CLIENT FEEDBACK',

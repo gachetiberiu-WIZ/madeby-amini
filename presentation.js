@@ -20,7 +20,8 @@ window.AMINI_PRESENTATION = {
       { "image": "assets/octopus-02.jpg" },
       { "image": "assets/octopus-03.jpg" },
       { "image": "assets/octopus-04.jpg" },
-      { "image": "assets/octopus-05.jpg" }
+      { "image": "assets/octopus-05.jpg" },
+      { "image": "assets/octopus-06.jpg" }
     ]
   },
   "trophy": {
