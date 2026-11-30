@@ -1,79 +1,441 @@
+// Made by Amini — B2B Custom Projects Content (RO / EN)
 window.AMINI_CONTENT = {
   ro: {
-    nav: { projects: 'Proiecte', approach: 'Cum colaborăm', contact: 'Contact' },
-    hero: { eyebrow: 'AMINI · PROIECTE PERSONALIZATE', title: 'Idei care prind formă.', description: 'Obiecte imprimate 3D, create în jurul ideii tale. Descoperă lucrările Amini și hai să discutăm despre următorul tău proiect.', cta: 'Discută proiectul tău', secondary: 'Vezi proiectele' },
-    intro: { eyebrow: 'PENTRU BRANDURI ȘI AFACERI', title: 'De la idee la obiect.', body: 'Fie că ai un concept clar sau doar o direcție, putem explora împreună forma, dimensiunea și aspectul unui obiect potrivit proiectului tău. Fiecare propunere începe cu o conversație.' },
-    projects: { eyebrow: 'PORTOFOLIU', title: 'Idei devenite obiecte.', description: 'O selecție vizuală de lucrări care arată posibilitățile imprimării 3D.', filters: [{ id: 'all', label: 'Toate' }], items: [] },
-    process: { eyebrow: 'COLABORARE', title: 'Simplu, pas cu pas.', steps: [
-      { number: '01', title: 'Ne povestești ideea', body: 'Spune-ne ce îți imaginezi, unde va fi folosit obiectul și ce cantitate ai în vedere.' },
-      { number: '02', title: 'Explorăm posibilitățile', body: 'Discutăm forma, dimensiunile și aspectul, în funcție de nevoile proiectului.' },
-      { number: '03', title: 'Stabilim detaliile', body: 'Clarificăm împreună soluția, costurile și calendarul înainte de a merge mai departe.' }
-    ] },
-    contact: { eyebrow: 'HAI SĂ VORBIM', title: 'Ce ai vrea să creăm?', body: 'Trimite-ne câteva detalii despre idee, cantitate și termenul dorit. Revenim cu întrebările potrivite pentru a înțelege proiectul.', email: 'irina.paun1998@gmail.com', label: 'Scrie-ne despre proiect' },
-    footer: { note: 'Obiecte create strat cu strat.' }
+    nav: {
+      projects: 'Proiecte',
+      approach: 'Cum colaborăm',
+      reviews: 'Recenzii',
+      contact: 'Contact',
+      store: 'Magazin amini.ro ↗',
+      cta: 'Cere o propunere'
+    },
+    hero: {
+      eyebrow: 'MADE BY AMINI · PROIECTE B2B PERSONALIZATE',
+      title: 'Obiecte create <em>special</em> pentru brandul tău.',
+      description: 'Proiectăm și imprimăm 3D obiecte personalizate pentru restaurante, evenimente, spații comerciale și cadouri corporate — de la prototip până la serie mică sau medie.',
+      cta: 'Discută un proiect',
+      secondary: 'Vezi portofoliul',
+      store: 'Magazin amini.ro ↗',
+      stats: [
+        { value: '100%', label: 'Personalizat pe brand' },
+        { value: 'Prototip', label: 'Înainte de producție' },
+        { value: 'Serie mică & medie', label: 'Flexibil pentru B2B' }
+      ]
+    },
+    clients: {
+      label: 'Branduri și organizații care au lucrat cu noi',
+      names: [
+        'Buongiorno',
+        'City Grill',
+        'Pescăruș',
+        'Cupa Marian Drăgulescu',
+        'Fundația APAN',
+        'Băiatu’ cu Flori',
+        'GymStars'
+      ]
+    },
+    projects: {
+      eyebrow: 'PORTOFOLIU SELECTIV',
+      title: 'Idei care au prins formă.',
+      description: 'Fiecare proiect pornește de la o nevoie reală. Dă click pe orice lucrare pentru a vedea galeria completă de fotografii.',
+      photoCountLabel: 'foto',
+      viewGallery: 'Vezi galeria',
+      filters: [
+        { id: 'all', label: 'Toate' },
+        { id: 'hospitality', label: 'HoReCa' },
+        { id: 'awards', label: 'Trofee & Evenimente' },
+        { id: 'display', label: 'Display & Decor' },
+        { id: 'gifts', label: 'Cadouri & Obiecte' }
+      ],
+      items: [
+        {
+          id: 'tower',
+          client: 'Buongiorno',
+          title: 'Râșnițe Turnul din Pisa',
+          category: 'hospitality',
+          categoryLabel: 'HoReCa',
+          studioHero: true,
+          alt: 'Râșnițe funcționale în formă de Turnul din Pisa personalizate Buongiorno',
+          description: 'Râșnițe funcționale pentru sare și piper, modelate în forma Turnului din Pisa cu inscripția Buongiorno integrată direct în geometria obiectului.',
+          details: ['Funcționale (sare & piper)', 'Logo integrat în relief', 'Serie pentru mesele restaurantului']
+        },
+        {
+          id: 'octopus',
+          client: 'Buongiorno',
+          title: 'Sculptură Caracatiță',
+          category: 'hospitality',
+          categoryLabel: 'HoReCa',
+          alt: 'Sculptură portocalie în formă de caracatiță pictată cu aerograf pentru Buongiorno',
+          description: 'Sculptură decorativă pictată manual cu aerograful, realizată pentru campania dedicată fructelor de mare, montată pe soclu personalizat.',
+          details: ['Finisaj cu aerograf', 'Soclu inscripționat', 'Piesă centrală de campanie']
+        },
+        {
+          id: 'trophy',
+          client: 'Cupa Marian Drăgulescu',
+          title: 'Trofee Competiție Gimnastică',
+          category: 'awards',
+          categoryLabel: 'Trofee & Evenimente',
+          studioHero: true,
+          alt: 'Trofeu personalizat Cupa Marian Drăgulescu cu siluetă de gimnast în cerc auriu',
+          description: 'Trofee create special pentru Cupa Marian Drăgulescu: siluetă sculpturală de gimnast încadrată într-un cerc auriu, pe soclu negru personalizat.',
+          details: ['Design dedicat competiției', 'Contrast negru mat & auriu', 'Soclu inscripționat']
+        },
+        {
+          id: 'table-sign',
+          client: 'City Grill',
+          title: 'Semne de masă personalizate',
+          category: 'hospitality',
+          categoryLabel: 'HoReCa',
+          alt: 'Semne de masă circulare roșii cu litera g pe suport compact pentru City Grill',
+          description: 'Semne circulare de masă cu monograma brandului, realizate în culoarea identității vizuale pe suporturi stabile și discrete.',
+          details: ['Identitate cromatică exactă', 'Bază compactă și stabilă', 'Producție în serie']
+        },
+        {
+          id: 'seagull-signs',
+          client: 'Pescăruș',
+          title: 'Semne de masă Pescăruș',
+          category: 'hospitality',
+          categoryLabel: 'HoReCa',
+          alt: 'Semne de masă albastre în formă de pescăruș pe tije și socluri inscripționate',
+          description: 'Semne de masă sculpturale în formă de pescăruș, într-o nuanță calmă de albastru, montate pe socluri inscripționate pentru identitatea restaurantului.',
+          details: ['Formă simbolică dedicată', 'Socluri personalizate', 'Rezistente la utilizare zilnică']
+        },
+        {
+          id: 'flowers',
+          client: 'Băiatu’ cu Flori',
+          title: 'Ghivece sculpturale XL',
+          category: 'display',
+          categoryLabel: 'Display & Decor',
+          alt: 'Ghivece XL personalizate cu textură sculpturală pentru Băiatu cu Flori',
+          description: 'Ghivece de dimensiune XL cu textură organică, create la comandă pentru aranjamente florale statement și decor de evenimente.',
+          details: ['Dimensiune XL', 'Textură organică Amini', 'Paletă neutră caldă']
+        },
+        {
+          id: 'display',
+          client: 'Spațiu Comercial',
+          title: 'Display modular cu etaje',
+          category: 'display',
+          categoryLabel: 'Display & Decor',
+          alt: 'Display negru cu etaje pentru expunere produse pe tejghea',
+          description: 'Suport de expunere cu etaje deschise, dimensionat exact pe produsele clientului pentru vizibilitate maximă la tejghea.',
+          details: ['Dimensionat pe produs', 'Finisaj negru mat', 'Structură stabilă pentru retail']
+        },
+        {
+          id: 'green-set',
+          client: 'Fundația APAN',
+          title: 'Seturi cadou personalizate',
+          category: 'gifts',
+          categoryLabel: 'Cadouri & Obiecte',
+          alt: 'Set de produse Amini personalizate în verde și alb pentru Fundația APAN',
+          description: 'Produse din colecția Amini personalizate cromatic și cu identitatea Fundației APAN, pregătite ca daruri memorabile pentru parteneri.',
+          details: ['Paletă cromatică dedicată', 'Piese din colecția Amini', 'Cadouri corporate cu impact']
+        },
+        {
+          id: 'gymstars',
+          client: 'GymStars',
+          title: 'Accesorii de carte personalizate',
+          category: 'gifts',
+          categoryLabel: 'Cadouri & Obiecte',
+          alt: 'Accesorii și semne de carte personalizate cu ilustrații de gimnaste pentru GymStars',
+          description: 'Semne și accesorii de carte personalizate cu ilustrații de gimnaste și cartonașe tematice, create pentru participanții competiției GymStars.',
+          details: ['Ilustrații tematice', 'Personalizare completă', 'Ambalare pregătită pentru eveniment']
+        }
+      ]
+    },
+    approach: {
+      eyebrow: 'CUM COLABORĂM',
+      title: 'De la o schiță sau o idee, la obiectul finit.',
+      subtitle: 'Fără complicații tehnice. Ne ocupăm de modelare 3D, prototipare, finisaj și livrare — adaptat pe bugetul și termenul proiectului tău.',
+      steps: [
+        {
+          number: '01',
+          title: 'Brief & Direcție',
+          body: 'Ne spui ce vrei să obții, unde va fi folosit obiectul, cantitatea estimată și termenul. Chiar și o simplă poză de inspirație e suficientă.'
+        },
+        {
+          number: '02',
+          title: 'Modelare & Prototip',
+          body: 'Propunem forma, proporțiile și culorile, apoi realizăm o mostră fizică pentru a valida fiecare detaliu înainte de serie.'
+        },
+        {
+          number: '03',
+          title: 'Personalizare & Finisaj',
+          body: 'Integrăm logo-uri în relief, alegem texturi și nuanțe pe brand sau adăugăm finisaje speciale (inclusiv vopsire cu aerograf).'
+        },
+        {
+          number: '04',
+          title: 'Producție & Livrare',
+          body: 'Producem seria stabilită cu control atent al calității și livrăm gata de folosit în locație sau la eveniment.'
+        }
+      ]
+    },
+    reviews: {
+      eyebrow: 'FEEDBACK CLIENȚI',
+      title: 'Ce spun partenerii noștri.',
+      items: [
+        {
+          quote: '„Obiectele au atras imediat atenția clienților pe mese — arată impecabil, sunt practice și exact în spiritul brandului nostru.”',
+          author: 'Echipa Buongiorno',
+          role: 'HoReCa · Proiecte personalizate'
+        },
+        {
+          quote: '„Trofeele au fost un adevărat punct de atracție la premiere. Execuție foarte curată, comunicare rapidă și atenție reală la detalii.”',
+          author: 'Organizare Competiție',
+          role: 'Evenimente sportive · Trofee custom'
+        },
+        {
+          quote: '„Am primit exact atmosfera pe care ne-am dorit-o: forme curate, culori calde și o colaborare extrem de simplă de la prima discuție până la livrare.”',
+          author: 'Partener Corporate',
+          role: 'Cadouri & Decor personalizat'
+        }
+      ]
+    },
+    contact: {
+      eyebrow: 'HAI SĂ CREĂM ÎMPREUNĂ',
+      title: 'Ai o idee pentru brandul tău?',
+      body: 'Spune-ne câteva detalii și revenim rapid cu propuneri concrete, opțiuni de personalizare și estimare de timp.',
+      email: 'irina.paun1998@gmail.com',
+      form: {
+        categoryLabel: 'Tip proiect',
+        categories: ['HoReCa (râșnițe, semne, decor)', 'Trofee & Evenimente', 'Display & Retail', 'Cadouri Corporate / Branded', 'Alt proiect personalizat'],
+        quantityLabel: 'Cantitate estimată',
+        quantities: ['1 – 10 buc.', '10 – 50 buc.', '50 – 200 buc.', '200+ buc.', 'Încă nu știu'],
+        messageLabel: 'Pe scurt despre idee',
+        messagePlaceholder: 'Ex: Ne dorim 30 de suporturi de masă cu logo-ul restaurantului pentru luna viitoare...',
+        sendEmail: 'Trimite pe email',
+        copyBrief: 'Copiază mesajul',
+        copied: 'Copiat!'
+      }
+    },
+    modal: {
+      close: 'Închide',
+      prev: 'Anterioara',
+      next: 'Următoarea',
+      requestSimilar: 'Vreau un proiect similar',
+      originalPhoto: 'Deschide imaginea la rezoluție mare'
+    },
+    footer: {
+      note: 'Made by Amini · Obiecte 3D personalizate pentru branduri.',
+      mainSite: 'Vezi magazinul amini.ro',
+      backTop: 'Sus ↑'
+    }
   },
   en: {
-    nav: { projects: 'Projects', approach: 'How we work', contact: 'Contact' },
-    hero: { eyebrow: 'AMINI · CUSTOM PROJECTS', title: 'Ideas taking shape.', description: '3D-printed objects built around your idea. Explore Amini’s work and tell us about your next project.', cta: 'Discuss your project', secondary: 'Explore projects' },
-    intro: { eyebrow: 'FOR BRANDS AND BUSINESSES', title: 'From idea to object.', body: 'Whether you have a clear concept or a starting point, we can explore the shape, size and appearance of an object suited to your project. Every proposal begins with a conversation.' },
-    projects: { eyebrow: 'PORTFOLIO', title: 'Ideas made tangible.', description: 'A visual selection of work showing the possibilities of 3D printing.', filters: [{ id: 'all', label: 'All' }], items: [] },
-    process: { eyebrow: 'WORKING TOGETHER', title: 'A simple way forward.', steps: [
-      { number: '01', title: 'Tell us your idea', body: 'Share what you have in mind, where the object will be used and the quantity you need.' },
-      { number: '02', title: 'Explore the possibilities', body: 'We discuss shape, dimensions and appearance in relation to your project.' },
-      { number: '03', title: 'Agree on the details', body: 'Together we clarify the solution, costs and timing before moving forward.' }
-    ] },
-    contact: { eyebrow: 'LET’S TALK', title: 'What shall we create?', body: 'Send us a few details about your idea, quantity and desired timeline. We’ll follow up with questions to understand your project.', email: 'irina.paun1998@gmail.com', label: 'Tell us about your project' },
-    footer: { note: 'Objects created layer by layer.' }
+    nav: {
+      projects: 'Projects',
+      approach: 'How we work',
+      reviews: 'Reviews',
+      contact: 'Contact',
+      cta: 'Start a project'
+    },
+    hero: {
+      eyebrow: 'MADE BY AMINI · CUSTOM B2B PROJECTS',
+      title: 'Objects crafted <em>specifically</em> for your brand.',
+      description: 'We design and 3D-print bespoke objects for hospitality, events, retail displays, and corporate gifting — from first prototype to small or medium production runs.',
+      cta: 'Discuss a project',
+      secondary: 'Explore portfolio',
+      stats: [
+        { value: '100%', label: 'Tailored to your brand' },
+        { value: 'Prototype', label: 'Before full production' },
+        { value: 'Small & mid runs', label: 'Flexible for B2B' }
+      ]
+    },
+    clients: {
+      label: 'Brands & organizations we’ve collaborated with',
+      names: [
+        'Buongiorno',
+        'City Grill',
+        'Pescăruș',
+        'Cupa Marian Drăgulescu',
+        'Fundația APAN',
+        'Băiatu’ cu Flori',
+        'GymStars'
+      ]
+    },
+    projects: {
+      eyebrow: 'SELECTED WORK',
+      title: 'Ideas made tangible.',
+      description: 'Every piece starts with a real brief. Click any project to browse its full photo gallery.',
+      photoCountLabel: 'photos',
+      viewGallery: 'View gallery',
+      filters: [
+        { id: 'all', label: 'All' },
+        { id: 'hospitality', label: 'Hospitality' },
+        { id: 'awards', label: 'Awards & Events' },
+        { id: 'display', label: 'Display & Decor' },
+        { id: 'gifts', label: 'Gifts & Objects' }
+      ],
+      items: [
+        {
+          id: 'tower',
+          client: 'Buongiorno',
+          title: 'Leaning Tower Grinders',
+          category: 'hospitality',
+          categoryLabel: 'Hospitality',
+          studioHero: true,
+          alt: 'Functional Leaning Tower of Pisa salt and pepper grinders branded Buongiorno',
+          description: 'Functional salt and pepper grinders shaped after the Leaning Tower of Pisa, with the Buongiorno wordmark integrated directly into the geometry.',
+          details: ['Functional salt & pepper', 'Embossed brand lettering', 'Tabletop restaurant run']
+        },
+        {
+          id: 'octopus',
+          client: 'Buongiorno',
+          title: 'Airbrushed Octopus Sculpture',
+          category: 'hospitality',
+          categoryLabel: 'Hospitality',
+          alt: 'Airbrush-painted orange octopus sculpture on a branded Buongiorno base',
+          description: 'Expressive centerpiece sculpture finished by hand with airbrush paint for a seasonal seafood campaign, mounted on a custom inscribed base.',
+          details: ['Hand airbrushed finish', 'Inscribed custom base', 'Campaign centerpiece']
+        },
+        {
+          id: 'trophy',
+          client: 'Marian Drăgulescu Cup',
+          title: 'Gymnastics Competition Trophies',
+          category: 'awards',
+          categoryLabel: 'Awards & Events',
+          studioHero: true,
+          alt: 'Custom trophy for Marian Drăgulescu Cup with gymnast silhouette in a gold ring',
+          description: 'Bespoke trophies for the Marian Drăgulescu Cup gymnastics competition: a sculptural gymnast silhouette framed in gold on a matte black inscribed base.',
+          details: ['Dedicated competition design', 'Matte black & gold contrast', 'Inscribed base']
+        },
+        {
+          id: 'table-sign',
+          client: 'City Grill',
+          title: 'Branded Table Signs',
+          category: 'hospitality',
+          categoryLabel: 'Hospitality',
+          alt: 'Circular red table signs with letter g on compact stands for City Grill',
+          description: 'Circular tabletop signs featuring the brand monogram, color-matched to City Grill’s identity on compact, stable stands.',
+          details: ['Brand-matched color', 'Compact stable stand', 'Series production']
+        },
+        {
+          id: 'seagull-signs',
+          client: 'Pescăruș',
+          title: 'Seagull Table Signs',
+          category: 'hospitality',
+          categoryLabel: 'Hospitality',
+          alt: 'Blue seagull-shaped table signs mounted on rods and inscribed bases',
+          description: 'Sculptural seagull-shaped tabletop signs in a calm coastal blue, mounted on custom inscribed bases tailored to the restaurant’s identity.',
+          details: ['Bespoke silhouette', 'Inscribed square bases', 'Built for daily service']
+        },
+        {
+          id: 'flowers',
+          client: 'Băiatu’ cu Flori',
+          title: 'Sculptural XL Planters',
+          category: 'display',
+          categoryLabel: 'Display & Decor',
+          alt: 'Custom XL sculptural planters shown with floral arrangements',
+          description: 'Oversized XL planters with Amini’s signature organic texture, created to frame statement floral arrangements and event installations.',
+          details: ['XL format', 'Organic textured surface', 'Warm neutral palette']
+        },
+        {
+          id: 'display',
+          client: 'Retail Space',
+          title: 'Tiered Countertop Display',
+          category: 'display',
+          categoryLabel: 'Display & Decor',
+          alt: 'Matte black tiered retail display photographed on a counter',
+          description: 'Open-tier display stand engineered around the client’s exact product dimensions for clean presentation at the counter.',
+          details: ['Custom-fitted dimensions', 'Matte black finish', 'Stable retail build']
+        },
+        {
+          id: 'green-set',
+          client: 'Fundația APAN',
+          title: 'Personalized Gift Sets',
+          category: 'gifts',
+          categoryLabel: 'Gifts & Objects',
+          alt: 'Curated set of green and white personalized Amini objects for Fundația APAN',
+          description: 'Signature Amini pieces color-customized and branded for Fundația APAN as thoughtful, lasting gifts for partners and supporters.',
+          details: ['Dedicated color palette', 'Signature Amini pieces', 'Memorable corporate gifting']
+        },
+        {
+          id: 'gymstars',
+          client: 'GymStars',
+          title: 'Custom Book Accessories',
+          category: 'gifts',
+          categoryLabel: 'Gifts & Objects',
+          alt: 'Custom book accessories and illustrated bookmarks for GymStars',
+          description: 'Custom book accessories and illustrated gymnast bookmarks paired with themed cards, produced for GymStars competition participants.',
+          details: ['Themed illustrations', 'Full customization', 'Event-ready presentation']
+        }
+      ]
+    },
+    approach: {
+      eyebrow: 'HOW WE WORK',
+      title: 'From a rough idea to a finished object.',
+      subtitle: 'No technical headaches. We handle 3D modeling, prototyping, finishing, and delivery — tailored to your timeline and quantities.',
+      steps: [
+        {
+          number: '01',
+          title: 'Brief & Direction',
+          body: 'Tell us what you envision, where it will be used, rough quantities, and timing. Even a quick reference photo is enough to start.'
+        },
+        {
+          number: '02',
+          title: 'Modeling & Prototype',
+          body: 'We propose proportions, textures, and colors, then produce a physical sample so you can approve every detail before production.'
+        },
+        {
+          number: '03',
+          title: 'Branding & Finishing',
+          body: 'We integrate embossed logos, match brand colors, or add hand-crafted finishes including airbrush painting.'
+        },
+        {
+          number: '04',
+          title: 'Production & Delivery',
+          body: 'We manufacture your run with careful quality checks and deliver ready for your venue, retail counter, or event.'
+        }
+      ]
+    },
+    reviews: {
+      eyebrow: 'CLIENT FEEDBACK',
+      title: 'What our partners say.',
+      items: [
+        {
+          quote: '“The pieces immediately caught our guests’ eye at the table — refined, practical, and completely aligned with our brand.”',
+          author: 'Buongiorno Team',
+          role: 'Hospitality · Custom objects'
+        },
+        {
+          quote: '“The trophies were a real highlight of the award ceremony. Clean execution, fast communication, and genuine attention to detail.”',
+          author: 'Event Organizers',
+          role: 'Sports events · Bespoke awards'
+        },
+        {
+          quote: '“We got the exact mood we wanted: calm sculptural forms, warm colors, and a smooth process from first call to delivery.”',
+          author: 'Corporate Partner',
+          role: 'Bespoke gifting & decor'
+        }
+      ]
+    },
+    contact: {
+      eyebrow: 'LET’S CREATE TOGETHER',
+      title: 'Have an idea for your brand?',
+      body: 'Share a few details below and we’ll reply with concrete suggestions, customization options, and an estimated timeline.',
+      email: 'irina.paun1998@gmail.com',
+      form: {
+        categoryLabel: 'Project type',
+        categories: ['Hospitality (grinders, signs, decor)', 'Awards & Events', 'Display & Retail', 'Corporate / Branded Gifts', 'Other custom project'],
+        quantityLabel: 'Estimated quantity',
+        quantities: ['1 – 10 pcs', '10 – 50 pcs', '50 – 200 pcs', '200+ pcs', 'Not sure yet'],
+        messageLabel: 'Tell us about your idea',
+        messagePlaceholder: 'E.g. We need 30 branded table signs for our restaurant opening next month...',
+        sendEmail: 'Send via email',
+        copyBrief: 'Copy brief',
+        copied: 'Copied!'
+      }
+    },
+    modal: {
+      close: 'Close',
+      prev: 'Previous',
+      next: 'Next',
+      requestSimilar: 'Request a similar project',
+      originalPhoto: 'Open full-resolution image'
+    },
+    footer: {
+      note: 'Made by Amini · Bespoke 3D-printed objects for brands.',
+      mainSite: 'Visit amini.ro store',
+      backTop: 'Top ↑'
+    }
   }
 };
-window.AMINI_CONTENT.ro.projects.filters = [{id:'all',label:'Toate'},{id:'objects',label:'Obiecte'},{id:'awards',label:'Trofee'},{id:'display',label:'Display'}];
-window.AMINI_CONTENT.en.projects.filters = [{id:'all',label:'All'},{id:'objects',label:'Objects'},{id:'awards',label:'Awards'},{id:'display',label:'Display'}];
-window.AMINI_CONTENT.ro.projects.items = [
-{id:'tower',title:'Turnuri Buongiorno',category:'objects',categoryLabel:'Obiecte',image:'assets/tower-context.jpg',alt:'Două obiecte în formă de turn, cu inscripția Buongiorno, pe o masă',description:'Forme inspirate de un turn, fotografiate pe o masă alături de preparate.',details:['Formă arhitecturală','Inscripție integrată']},
-{id:'octopus',title:'Caracatiță Buongiorno',category:'objects',categoryLabel:'Obiecte',image:'assets/sculpture.jpg',alt:'Sculptură portocalie în formă de caracatiță, pe un soclu cu inscripția Buongiorno',description:'O sculptură expresivă, cu tentacule detaliate și soclu inscripționat.',details:['Formă figurativă','Soclu personalizat']},
-{id:'trophy',title:'Cupa Marian Drăgulescu',category:'awards',categoryLabel:'Trofee',image:'assets/trophy.jpg',alt:'Trofeu cu o siluetă de gimnast într-un cerc auriu, pe soclu negru inscripționat',description:'O siluetă de gimnastă încadrată de un cerc, pe un soclu inscripționat.',details:['Siluetă figurativă','Inscripție pe soclu']},
-{id:'table-sign',title:'Semn de masă',category:'display',categoryLabel:'Display',image:'assets/table-branding.jpg',alt:'Două semne circulare roșii cu litera g, montate pe suporturi',description:'Semne circulare cu literă grafică, susținute de baze compacte.',details:['Element grafic','Suport de masă']},
-{id:'display',title:'Display cu etaje',category:'display',categoryLabel:'Display',image:'assets/display.jpg',alt:'Display negru cu mai multe etaje, fotografiat pe o tejghea',description:'O structură neagră cu etaje, fotografiată într-un spațiu comercial.',details:['Formă geometrică','Etaje deschise']},
-{id:'blue-awards',title:'Semne de masă · Pescăruș',category:'display',categoryLabel:'Display',image:'assets/blue-awards.jpg',alt:'Grup de obiecte albastre pe tije și socluri pătrate',description:'Un grup de piese albastre cu forme fluide, montate pe socluri.',details:['Formă organică','Socluri inscripționate']},
-{id:'flowers',title:'Vază și flori',category:'objects',categoryLabel:'Obiecte',image:'assets/floral-vase.jpg',alt:'Aranjament floral alb într-o vază bej cu formă sculpturală',description:'O vază cu formă sculpturală, fotografiată cu un aranjament floral.',details:['Formă sculpturală','Context floral']},
-{id:'green-set',title:'Set în verde',category:'objects',categoryLabel:'Obiecte',image:'assets/branded-set.jpg',alt:'Set de obiecte verzi și albe, inclusiv o lampă, pe o masă',description:'O selecție de obiecte în verde și alb, reunite într-un set.',details:['Paletă cromatică unitară','Obiecte complementare']}
-];
-window.AMINI_CONTENT.en.projects.items = [
-{id:'tower',title:'Buongiorno towers',category:'objects',categoryLabel:'Objects',image:'assets/tower-context.jpg',alt:'Two tower-shaped objects marked Buongiorno on a table',description:'Tower-inspired forms photographed on a table alongside food.',details:['Architectural form','Integrated lettering']},
-{id:'octopus',title:'Buongiorno octopus',category:'objects',categoryLabel:'Objects',image:'assets/sculpture.jpg',alt:'Orange octopus sculpture on a base marked Buongiorno',description:'An expressive sculpture with detailed tentacles and a lettered base.',details:['Figurative form','Custom base']},
-{id:'trophy',title:'Marian Drăgulescu Cup',category:'awards',categoryLabel:'Awards',image:'assets/trophy.jpg',alt:'Trophy with the figure of a gymnast inside a gold circle on a lettered black base',description:'A gymnast’s silhouette framed by a circle, on an inscribed base.',details:['Figurative silhouette','Inscribed base']},
-{id:'table-sign',title:'Table sign',category:'display',categoryLabel:'Display',image:'assets/table-branding.jpg',alt:'Two red circular signs with the letter g, mounted on stands',description:'Circular signs with a graphic letter, supported by compact bases.',details:['Graphic element','Tabletop stand']},
-{id:'display',title:'Tiered display',category:'display',categoryLabel:'Display',image:'assets/display.jpg',alt:'Black tiered display photographed on a retail counter',description:'A black tiered structure photographed in a commercial setting.',details:['Geometric form','Open tiers']},
-{id:'blue-awards',title:'Table signs · Pescăruș',category:'display',categoryLabel:'Display',image:'assets/blue-awards.jpg',alt:'Group of blue objects mounted on rods and square bases',description:'A group of blue pieces with fluid forms, mounted on bases.',details:['Organic form','Inscribed bases']},
-{id:'flowers',title:'Vase and flowers',category:'objects',categoryLabel:'Objects',image:'assets/floral-vase.jpg',alt:'White flower arrangement in a sculptural beige vase',description:'A sculptural vase photographed with a floral arrangement.',details:['Sculptural form','Floral setting']},
-{id:'green-set',title:'Set in green',category:'objects',categoryLabel:'Objects',image:'assets/branded-set.jpg',alt:'A set of green and white objects, including a lamp, on a table',description:'A selection of green and white objects brought together as a set.',details:['Coordinated palette','Complementary objects']}
-];
-
-// User-supplied project annotations, 2026-11-30, supersede visual inferences.
-for (const locale of ['ro', 'en']) {
-  const ro = locale === 'ro';
-  const items = window.AMINI_CONTENT[locale].projects.items;
-  const set = (id, fields) => Object.assign(items.find(item => item.id === id), fields);
-  set('tower', ro ? {title:'Râșnițe · Buongiorno',alt:'Râșnițe în formă de Turnul din Pisa, cu inscripția Buongiorno, pe o masă',description:'Râșnițe funcționale pentru sare și piper, inspirate de Turnul din Pisa.',details:['Sare și piper','Formă arhitecturală']} : {title:'Grinders · Buongiorno',alt:'Leaning Tower of Pisa-shaped grinders marked Buongiorno on a table',description:'Functional salt and pepper grinders inspired by the Leaning Tower of Pisa.',details:['Salt and pepper','Architectural form']});
-  set('octopus', ro ? {title:'Caracatiță · Buongiorno',description:'Sculptură pictată cu aerograful pentru o campanie dedicată fructelor de mare.',details:['Pictură cu aerograf','Campanie fructe de mare']} : {title:'Octopus · Buongiorno',description:'An airbrush-painted sculpture for a seafood campaign.',details:['Airbrush painted','Seafood campaign']});
-  set('trophy', ro ? {title:'Trofee · Cupa Marian Drăgulescu',description:'Trofee pentru competiția de gimnastică Cupa Marian Drăgulescu, cu o siluetă de gimnast încadrată de un cerc.',details:['Competiție de gimnastică','Soclu inscripționat']} : {title:'Awards · Marian Drăgulescu Cup',description:'Awards for the Marian Drăgulescu Cup gymnastics competition, featuring the figure of a gymnast framed by a circle.',details:['Gymnastics competition','Inscribed base']});
-  set('table-sign', ro ? {title:'Semne de masă · City Grill',description:'Semne de masă circulare, personalizate pentru City Grill.',details:['Identitate vizuală','Suport de masă']} : {title:'Table signs · City Grill',description:'Circular table signs personalized for City Grill.',details:['Visual identity','Tabletop stand']});
-  set('blue-awards', ro ? {id:'seagull-signs',title:'Semne de masă · Pescăruș',category:'display',categoryLabel:'Display',alt:'Grup de semne de masă albastre în formă de pescăruș, pe tije și socluri',description:'Semne de masă în formă de pescăruș, personalizate pentru Pescăruș.',details:['Formă de pescăruș','Suport de masă']} : {id:'seagull-signs',title:'Table signs · Pescăruș',category:'display',categoryLabel:'Display',alt:'Group of blue seagull-shaped table signs on rods and bases',description:'Seagull-shaped table signs personalized for Pescăruș.',details:['Seagull form','Tabletop stand']});
-  set('flowers', ro ? {title:'Ghivece XL · Băiatu’ cu Flori',description:'Ghivece XL personalizate pentru Băiatu’ cu Flori, prezentate alături de aranjamente florale.',details:['Dimensiune XL','Formă sculpturală']} : {title:'XL flower pots · Băiatu’ cu Flori',description:'Custom XL flower pots for Băiatu’ cu Flori, shown with floral arrangements.',details:['XL size','Sculptural form']});
-  set('green-set', ro ? {title:'Cadouri personalizate · Fundația APAN',description:'Produse Amini personalizate pentru Fundația APAN, Asociația Pacienților cu Afecțiuni Neurodegenerative.',details:['Produse Amini','Cadouri personalizate']} : {title:'Personalized gifts · Fundația APAN',description:'Personalized Amini products for Fundația APAN, the Association of Patients with Neurodegenerative Conditions.',details:['Amini products','Personalized gifts']});
-  items.push(ro ? {id:'gymstars',title:'Accesorii de carte · GymStars',category:'objects',categoryLabel:'Obiecte',image:'assets/bookmarks.png',alt:'Trei accesorii de carte ilustrate cu siluete de gimnaste',description:'Accesorii de carte personalizate pentru competiția de gimnastică GymStars.',details:['Ilustrații cu gimnaste','Personalizare']} : {id:'gymstars',title:'Book accessories · GymStars',category:'objects',categoryLabel:'Objects',image:'assets/bookmarks.png',alt:'Three book accessories illustrated with gymnast silhouettes',description:'Custom book accessories for the GymStars gymnastics competition.',details:['Gymnast illustrations','Personalization']});
-}
-
-// Buyer-facing taxonomy groups projects by practical use.
-for (const locale of ['ro', 'en']) {
-  const ro = locale === 'ro';
-  const c = window.AMINI_CONTENT[locale];
-  c.hero.eyebrow = ro ? 'AMINI · PENTRU BRANDURI ȘI AFACERI' : 'AMINI · FOR BRANDS AND BUSINESSES';
-  c.hero.description = ro ? 'Obiecte personalizate, imprimate 3D pentru branduri și afaceri. Descoperă proiectele Amini și spune-ne ce vrei să creezi.' : 'Custom 3D-printed objects for brands and businesses. Explore Amini projects and tell us what you want to create.';
-  c.projects.filters = ro ? [{id:'all',label:'Toate'},{id:'hospitality',label:'HoReCa'},{id:'awards',label:'Trofee'},{id:'display',label:'Display'},{id:'gifts',label:'Cadouri și obiecte'}] : [{id:'all',label:'All'},{id:'hospitality',label:'Hospitality'},{id:'awards',label:'Awards'},{id:'display',label:'Display'},{id:'gifts',label:'Gifts and objects'}];
-  for (const item of c.projects.items) {
-    if (['tower','octopus','table-sign','seagull-signs'].includes(item.id)) { item.category='hospitality'; item.categoryLabel=ro?'HoReCa':'Hospitality'; }
-    else if (['green-set','gymstars'].includes(item.id)) { item.category='gifts'; item.categoryLabel=ro?'Cadouri și obiecte':'Gifts and objects'; }
-    else if (item.id === 'flowers') { item.category='display'; item.categoryLabel='Display'; }
-  }
-}

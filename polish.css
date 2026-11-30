@@ -1,7 +1,1 @@
-/* All image surrounds share the page canvas; source photographs stay intact. */
-.square-frame, .overview-tile .square-frame, .overview-tile:hover .square-frame,
-.case-gallery, .gallery-main, .gallery-thumbs, .gallery-thumbs button,
-#dialog-gallery, #dialog-gallery .gallery-main { background: var(--paper); box-shadow: none; }
-.square-frame, .gallery-main, .gallery-thumbs button { border: 0; }
-.overview-tile .square-frame img, .gallery-main img, .gallery-thumbs img { padding: 0; border: 0; box-shadow: none; object-fit: contain; }
-.gallery-thumbs button[aria-pressed=true] { border: 0; box-shadow: inset 0 -2px var(--ink); }
+/* Styles consolidated into styles.css */

@@ -1,11 +1,188 @@
 <!doctype html>
-<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3ec"><meta name="description" content="Made by Amini. Obiecte personalizate pentru branduri și afaceri: HoReCa, trofee, display-uri și cadouri."><title>Made by Amini — proiecte personalizate</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="polish.css"><script defer src="content.js"></script><script defer src="presentation.js"></script><script defer src="app.js"></script></head>
-<body><a class="skip-link" href="#main">Mergi la conținut</a>
-<header class="site-header"><a class="brand" href="#" aria-label="Made by Amini"><img src="assets/logo.png" alt="Amini" width="105" height="32"><span>made by amini</span></a><nav aria-label="Navigare principală"><a href="#projects" data-i18n="nav.projects">Proiecte</a><a href="#approach" data-i18n="nav.approach">Cum colaborăm</a><a href="#contact" data-i18n="nav.contact">Contact</a></nav><div class="language-switch" aria-label="Language"><button type="button" data-language="ro" aria-pressed="true">RO</button><span>/</span><button type="button" data-language="en" aria-pressed="false">EN</button></div></header>
-<main id="main"><section class="overview-hero" aria-labelledby="hero-title"><div class="overview-copy"><p class="eyebrow" data-i18n="hero.eyebrow">Pentru branduri și afaceri</p><h1 id="hero-title" data-i18n="hero.title">Idei care prind formă.</h1><p class="overview-description" data-i18n="hero.description"></p><p id="hero-offer" class="offer"></p><a class="primary-link" href="#contact" data-i18n="hero.cta">Discută proiectul tău</a></div><div id="overview-tiles" class="overview-tiles" aria-label="O selecție de proiecte"></div></section>
-<section id="projects" class="projects-wrap" aria-labelledby="projects-title"><div class="projects-heading"><div><p class="eyebrow" data-i18n="projects.eyebrow"></p><h2 id="projects-title" data-i18n="projects.title"></h2></div><p data-i18n="projects.description"></p></div><div id="project-filters" class="filters" role="group" aria-label="Filtrează proiectele"></div><nav id="project-index" class="project-index" aria-label="Index proiecte"></nav><p id="gallery-status" class="sr-only" aria-live="polite"></p><div id="project-cases"></div></section>
-<section id="approach" class="approach"><div class="approach-heading"><p class="eyebrow" data-i18n="process.eyebrow"></p><h2 data-i18n="process.title"></h2></div><div id="process-steps" class="process-steps"></div></section>
-<section id="contact" class="contact"><p class="eyebrow" data-i18n="contact.eyebrow"></p><h2 data-i18n="contact.title"></h2><div class="contact-bottom"><p data-i18n="contact.body"></p><a id="contact-link" class="primary-link" href="mailto:irina.paun1998@gmail.com" data-i18n="contact.label"></a></div></section></main>
-<footer class="site-footer"><a href="#" aria-label="Amini"><img src="assets/logo.png" alt="Amini" width="85" height="25"></a><span data-i18n="footer.note"></span><a id="back-top" href="#">Sus</a></footer>
-<dialog id="project-dialog" aria-labelledby="dialog-title"><button id="dialog-close" type="button">Închide</button><div class="dialog-layout"><div id="dialog-gallery"></div><div class="dialog-copy"><p id="dialog-category" class="eyebrow"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><ul id="dialog-details"></ul><a id="dialog-source" target="_blank" rel="noopener"></a><a id="dialog-contact" class="primary-link" href="#contact"></a></div></div></dialog>
-</body></html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f4">
+  <meta name="description" content="Made by Amini — Obiecte imprimate 3D personalizate pentru branduri și afaceri: HoReCa, trofee, display-uri și cadouri corporate.">
+  <title>Made by Amini — Proiecte B2B personalizate</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="presentation.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Mergi la conținut</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Made by Amini">
+        <img src="assets/logo.png" alt="Amini" width="96" height="29">
+        <span class="brand-tag">made by amini</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigare principală">
+        <a href="#projects" data-i18n="nav.projects">Proiecte</a>
+        <a href="#approach" data-i18n="nav.approach">Cum colaborăm</a>
+        <a href="#reviews" data-i18n="nav.reviews">Recenzii</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm header-cta" href="https://amini.ro" target="_blank" rel="noopener" data-i18n="nav.store">Magazin amini.ro ↗</a>
+        <a class="btn btn-dark btn-sm header-cta" href="#contact" data-i18n="nav.cta">Cere o propunere</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">MADE BY AMINI · PROIECTE B2B PERSONALIZATE</p>
+          <h1 id="hero-title">Obiecte create <em>special</em> pentru brandul tău.</h1>
+          <p class="hero-desc" data-i18n="hero.description"></p>
+          <div class="hero-cta-row">
+            <a class="btn btn-dark" href="#contact" data-i18n="hero.cta">Discută un proiect</a>
+            <a class="btn btn-ghost" href="#projects" data-i18n="hero.secondary">Vezi portofoliul</a>
+            <a class="btn btn-ghost" href="https://amini.ro" target="_blank" rel="noopener" data-i18n="hero.store">Magazin amini.ro ↗</a>
+          </div>
+          <div id="hero-stats" class="hero-stats"></div>
+        </div>
+
+        <div id="hero-mosaic" class="hero-mosaic" aria-label="Selecție proiecte Amini"></div>
+      </div>
+    </section>
+
+    <!-- CLIENT STRIP -->
+    <section class="clients-band" aria-label="Clienți și parteneri">
+      <div class="container">
+        <p class="clients-label" data-i18n="clients.label">Branduri și organizații care au lucrat cu noi</p>
+        <ul id="clients-list" class="clients-list"></ul>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <p class="eyebrow" data-i18n="projects.eyebrow">PORTOFOLIU SELECTIV</p>
+            <h2 id="projects-title" data-i18n="projects.title">Idei care au prins formă.</h2>
+          </div>
+          <p class="section-lead" data-i18n="projects.description"></p>
+        </div>
+
+        <div id="project-filters" class="filter-bar" role="group" aria-label="Filtrează proiectele"></div>
+        <p id="gallery-status" class="sr-only" aria-live="polite"></p>
+        <div id="project-grid" class="project-grid"></div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section id="approach" class="section approach-section" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <p class="eyebrow eyebrow-light" data-i18n="approach.eyebrow">CUM COLABORĂM</p>
+            <h2 id="approach-title" data-i18n="approach.title">De la o schiță sau o idee, la obiectul finit.</h2>
+          </div>
+          <p class="section-lead section-lead-light" data-i18n="approach.subtitle"></p>
+        </div>
+
+        <div id="process-steps" class="process-grid"></div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section reviews-section" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="reviews.eyebrow">FEEDBACK CLIENȚI</p>
+          <h2 id="reviews-title" data-i18n="reviews.title">Ce spun partenerii noștri.</h2>
+        </div>
+
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BRIEF BUILDER -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow" data-i18n="contact.eyebrow">HAI SĂ CREĂM ÎMPREUNĂ</p>
+          <h2 id="contact-title" data-i18n="contact.title">Ai o idee pentru brandul tău?</h2>
+          <p class="contact-desc" data-i18n="contact.body"></p>
+          <a id="direct-email-link" class="direct-email" href="mailto:irina.paun1998@gmail.com">irina.paun1998@gmail.com</a>
+        </div>
+
+        <form id="brief-form" class="brief-card" novalidate>
+          <div class="brief-field">
+            <label class="brief-label" data-i18n="contact.form.categoryLabel">Tip proiect</label>
+            <div id="brief-categories" class="chip-group" role="group"></div>
+          </div>
+
+          <div class="brief-field">
+            <label class="brief-label" data-i18n="contact.form.quantityLabel">Cantitate estimată</label>
+            <div id="brief-quantities" class="chip-group" role="group"></div>
+          </div>
+
+          <div class="brief-field">
+            <label class="brief-label" for="brief-message" data-i18n="contact.form.messageLabel">Pe scurt despre idee</label>
+            <textarea id="brief-message" class="brief-textarea" rows="3"></textarea>
+          </div>
+
+          <div class="brief-actions">
+            <button type="submit" class="btn btn-dark" id="brief-send-btn" data-i18n="contact.form.sendEmail">Trimite pe email</button>
+            <button type="button" class="btn btn-ghost" id="brief-copy-btn" data-i18n="contact.form.copyBrief">Copiază mesajul</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Amini" width="76" height="23">
+        <span data-i18n="footer.note">Made by Amini · Obiecte 3D personalizate pentru branduri.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://amini.ro" target="_blank" rel="noopener" data-i18n="footer.mainSite">Vezi magazinul amini.ro</a>
+        <a href="#" data-i18n="footer.backTop">Sus ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX / PROJECT GALLERY MODAL -->
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-topbar">
+      <span id="dialog-counter" class="dialog-counter">1 / 5</span>
+      <button id="dialog-close" class="dialog-close" type="button" aria-label="Închide">✕</button>
+    </div>
+
+    <div class="dialog-body">
+      <div class="dialog-media">
+        <div class="dialog-stage" id="dialog-stage">
+          <img id="dialog-image" src="" alt="">
+          <button id="dialog-prev" class="stage-nav stage-prev" type="button" aria-label="Anterioara">‹</button>
+          <button id="dialog-next" class="stage-nav stage-next" type="button" aria-label="Următoarea">›</button>
+        </div>
+        <div id="dialog-thumbs" class="dialog-thumbs"></div>
+      </div>
+
+      <div class="dialog-info">
+        <p id="dialog-meta" class="eyebrow"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description" class="dialog-desc"></p>
+        <ul id="dialog-details" class="dialog-details"></ul>
+        <div class="dialog-cta-stack">
+          <button id="dialog-request-btn" class="btn btn-dark" type="button"></button>
+          <a id="dialog-source" class="dialog-source-link" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
